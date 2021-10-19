@@ -2,7 +2,7 @@ Table of Contents
 
 **1. High Concept**
 
-**2. Scope **
+**2. Scope**
 
 **3. Pitch**
 
