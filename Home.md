@@ -1,12 +1,12 @@
 Table of Contents
 
-**1.** High Concept
+**1. High Concept**
 
-**2.** Scope 
+**2. Scope **
 
-**3.** Pitch 
+**3. Pitch**
 
-**4.** Game Design 
+**4. Game Design**
 
      * Gold Nuggets
      * Genre and Scenario
