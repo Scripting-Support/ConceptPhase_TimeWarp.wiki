@@ -1,5 +1,3 @@
-Table of Contents
-
 **[1. High Concept](https://github.com/Scripting-Support/ConceptPhase_TimeWarp/wiki/High-Concept)**
 
 **2. Scope**
